@@ -1,0 +1,86 @@
+{
+  "bookings": [
+    {
+      "id": "8d5e",
+      "seat": "5",
+      "cart": [],
+      "total": 0
+    },
+    {
+      "id": "2628",
+      "seat": "5",
+      "cart": [
+        {
+          "id": 1,
+          "name": "Pizza",
+          "price": 200
+        }
+      ],
+      "total": 200
+    },
+    {
+      "id": "1400",
+      "seat": "6",
+      "cart": [
+        {
+          "id": 1,
+          "name": "Pizza",
+          "price": 200
+        }
+      ],
+      "total": 200
+    },
+    {
+      "id": "4eec",
+      "seat": "5",
+      "cart": [
+        {
+          "id": 1,
+          "name": "Pizza",
+          "price": 200
+        }
+      ],
+      "total": 200
+    },
+    {
+      "id": "58aa",
+      "name": "sumit",
+      "seat": "5",
+      "cart": [
+        {
+          "id": 1,
+          "name": "Pizza",
+          "price": 200
+        }
+      ],
+      "total": 200
+    },
+    {
+      "id": "4df6",
+      "name": "sumit",
+      "seat": "5",
+      "cart": [
+        {
+          "id": 1,
+          "name": "Pizza",
+          "price": 200
+        }
+      ],
+      "total": 200
+    }
+  ],
+  "seats": [
+    {
+      "id": "b3f5",
+      "number": "5"
+    },
+    {
+      "id": "29eb",
+      "number": "6"
+    },
+    {
+      "id": "7c1b",
+      "number": "7"
+    }
+  ]
+}
